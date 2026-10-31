@@ -1,5 +1,7 @@
 # AWS-Auditor-Framework
 # 🛡️ AWS-Auditor-Framework: Cloud Security & IAM Privilege Analysis Suite
+<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/78884461-0676-4a80-8ded-8de96f1500bb" />
+
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-brightgreen)](https://www.python.org/)
